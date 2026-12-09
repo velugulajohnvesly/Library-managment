@@ -1,0 +1,16 @@
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+h1, h2, h3 {
+  color: #243b67;
+}
+
+input, select {
+  background: white;
+  color: #222;
+}
